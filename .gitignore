@@ -1,0 +1,41 @@
+# Dependencies
+node_modules/
+
+# Production build
+dist/
+
+# Local runtime data and uploaded documents
+data/
+uploads/
+
+# Environment and secrets
+.env
+.env.*
+!.env.example
+
+# Logs and temporary files
+*.log
+*.tmp
+.codex*.out.log
+.codex*.err.log
+.codex*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# Coverage and cache
+coverage/
+.nyc_output/
+.vite/
+.vite-temp/
+
+# OS and editor noise
+.DS_Store
+Thumbs.db
+.idea/
+.vscode/
+
+# Generated deployment archives
+*.zip
+netlify-executor-cabinet/
